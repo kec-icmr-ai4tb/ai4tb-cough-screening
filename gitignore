@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+tb_outputs/
+coda/
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.zip
+*.wav
+*.log
+.env
